@@ -34,6 +34,34 @@
 ![BinarySearchTree](homework/Homework8.png)
 ![BinarySearchTree](homework/BinarySearchTree.png)
 
+### Homework9
+[infix to postfix calculator using stack](./homework/infix_to_postfix_calculator_using_stack.pde)
+![infix to postfix calculator using stack](homework/Homework9.png)
+![infix to postfix calculator using stack](homework/infix_to_postfix_calculator_using_stack.png)
+
+### Homework10
+[Pebble Placement Problem](./homework/Pebble_Placement_Problem.pde)
+![Pebble_Placement_Problem](homework/Homework10.png)
+![Pebble_Placement_Problem](homework/Pebble_Placement_Problem.png)
+
+### Homework 11
+[BFS and DFS for a graph](./homework/BFS_and_DFS_for_a_graph.pde)
+![BFS_and_DFS_for_a_graph](homework/Homework11.png)
+![BFS_and_DFS_for_a_graph](homework/BFS_and_DFS_for_a_graph.png)
+
+### Homework 12
+[Minimum_Spanning_Tree](./homework/Minimum_Spanning_Tree.pde)
+![Minimum_Spanning_Tree](homework/Homework12.png)
+![Minimum_Spanning_Tree](homework/Minimum_Spanning_Tree.png)
+
+
+
+
+
+
+
+
+
 
 
 
